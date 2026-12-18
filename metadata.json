@@ -1,0 +1,6 @@
+{
+  "name": "Medora Medical Center",
+  "description": "Cinematic 3D multi-specialty hospital experience with scroll-controlled architectural tour, live appointment booking, AI hospital receptionist, and clinical admin portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
